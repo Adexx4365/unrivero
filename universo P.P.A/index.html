@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nuestro Universo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+  <button id="btnDespegar">Despegar 🚀</button>
+  <div id="cartaOverlay" class="carta-overlay oculto">
+  <div class="carta-contenido">
+    <p>Mi crosqui,</p>
+    <p>Sé que no llevamos tanto tiempo juntos, pero hay algo curioso: contigo el tiempo se siente distinto. No mide lo que hemos vivido, mide lo que ya siento.</p>
+    <p>Programé este universo pensando en ti. Cada estrella que ves aquí la puse yo, una por una, hasta que formaron tus iniciales — porque así es como te siento en mi vida: apareciste de la nada, y ahora estás en todas partes.</p>
+    <p>No necesito una ocasión especial para hacer esto. Simplemente quería que supieras que pienso en ti más de lo que te imaginas, que tu risa se me queda pegada, y que estoy feliz de estar descubriéndote poco a poco.</p>
+    <p>Gracias por dejarme entrar en tu mundo. Este pequeño universo es mi forma de invitarte al mío.</p>
+    <p>Con todo mi cariño,<br>Juan 💫</p>
+    <button id="btnCerrarCarta">Cerrar</button>
+  </div>
+  </div>
+
+  <div id="intro" class="intro">
+  <canvas id="canvasParticulas"></canvas>
+  <div class="intro-texto">
+    <h1 id="tituloIntro" class="oculto-texto">NUESTRO UNIVERSO</h1>
+    <p id="mensajeIntro" class="oculto-texto">Mientras otros te dicen "te amo" y te mandan mensajes,<br>yo te programé un universo con tus iniciales<br>para poder expresar la cantidad de amor que siento por ti 💫</p>
+    <button id="btnEntrar" class="oculto-texto">Entrar</button>
+  </div>
+</div>
+</div>
+
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.160.0/build/three.module.js"
+      }
+    }
+  </script>
+
+  <script type="module" src="script.js"></script>
+  <script type="module" src="js/intro.js"></script>
+</body>
+</html>
